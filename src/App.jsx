@@ -142,33 +142,6 @@ function App() {
           </div>
         </section>
 
-        {/* Features section */}
-        <section className="features-section" id="features">
-          <div className="section-heading">
-            <span>WHY ZYRLINK?</span>
-            <h2>Small links. Big convenience.</h2>
-          </div>
-
-          <div className="features-grid">
-            <article className="feature-card">
-              <div className="feature-icon">✦</div>
-              <h3>Simple</h3>
-              <p>Shorten lengthy URLs without unnecessary steps.</p>
-            </article>
-
-            <article className="feature-card">
-              <div className="feature-icon">↗</div>
-              <h3>Shareable</h3>
-              <p>Make your links easier to share across platforms.</p>
-            </article>
-
-            <article className="feature-card">
-              <div className="feature-icon">⌁</div>
-              <h3>Clean design</h3>
-              <p>A simple experience that keeps things organized.</p>
-            </article>
-          </div>
-        </section>
       </main>
 
       {/* Footer */}
