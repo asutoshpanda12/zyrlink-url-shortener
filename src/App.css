@@ -236,14 +236,6 @@
   font-size: 12px;
 }
 
-/* Information sections */
-
-.info-section,
-.features-section {
-  max-width: 1080px;
-  margin: 0 auto;
-  padding: 65px 24px;
-}
 
 .section-heading {
   margin-bottom: 35px;
@@ -305,21 +297,7 @@
   line-height: 1.7;
 }
 
-.features-section {
-  padding-top: 45px;
-  padding-bottom: 90px;
-}
 
-.feature-icon {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  border-radius: 12px;
-  background: #f1ebff;
-  color: #7145db;
-  font-size: 23px;
-}
 
 /* Footer */
 
